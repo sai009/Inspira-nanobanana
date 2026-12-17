@@ -51,3 +51,7 @@ audio_output/
 # Secrets
 .env
 .env.local
+
+# Logs
+*.log
+logs/
